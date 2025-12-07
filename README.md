@@ -14,5 +14,5 @@ Measured outcomes: PR→PO −~3 days, TTQ −~50%, OTD/OTIF +~6 pp, stockouts �
 - ./06_exec-kpi-leadership/ — KPI dashboard, metrics library snapshot
 
 ## Contact
-- LinkedIn: https://www.linkedin.com/in/
-- Email: your.email@example.com
+- LinkedIn: https://www.linkedin.com/in/peym80
+- Email: jalil.mhdv@gmail.com
